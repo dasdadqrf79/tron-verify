@@ -1,0 +1,5 @@
+include README.md LICENSE CHANGELOG.md CONTRIBUTING.md SECURITY.md start.bat
+recursive-include docs *.md
+recursive-include verifier *.py
+recursive-include scripts *.py
+recursive-include .github *.yml
